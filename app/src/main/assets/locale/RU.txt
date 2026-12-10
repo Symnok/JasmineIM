@@ -296,12 +296,12 @@ s_about_5 := Сайты партнеры:[NL]samandroid.ru[NL]SexyDroid.ru[NL]di
 s_about_6 := Форум: http://4pda.ru/forum/index.php?showtopic=246247
 s_about_7 := Маркет: https://market.android.com/details?id=ru.ivansuper.jasmin
 s_about_1_new := Jasmine IM — это ICQ-клиент для Android. Проект модифицирован и дорабатывается сообществом KICQ .[NL]
-s_about_2_new := Исходная версия:[NL] Кудряков Иван (Ivansuper)[NL]
+s_about_2_new := Авторы:[NL] Иван Кудряков (ivansuper) - исходная версия Jasmine IM[NL] Александр Мельников (ALEXGREENCH) - возрождённая и обновлённая версия[NL] Symnok - эта версия[NL]
 s_about_3_new := Версия:
-s_about_4_new := GitHub проекта:[NL] https://github.com/ALEXGREENCH/JasmineIM
+s_about_4_new := Эта версия на GitHub:[NL] https://github.com/Symnok/JasmineIM[NL][NL]Исходный проект на GitHub:[NL] https://github.com/ALEXGREENCH/JasmineIM
 s_about_5_new := Telegram: [NL]https://t.me/kicq_official
 s_about_6_new := ВКонтакте: [NL]https://vk.com/oldicq
-s_about_7_new :=
+s_about_7_new := Лицензия: GNU GPL v3[NL] https://www.gnu.org/licenses/gpl-3.0.html
 s_status_text := Текст статуса
 s_delete_confirm := Вы подтверждаете удаление?
 s_exit_confirm := Вы действительно хотите выйти?
