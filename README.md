@@ -20,7 +20,7 @@ The APKs are copied to `builds/`.
 
 ## Credits
 
-- **Ivan Kudryakov ([@ivansuper](https://github.com/ivansuper))**: author of the original Jasmine IM
+- **Ivan Kudryakov (Telegram: @ivansuper))**: author of the original Jasmine IM
 - **Alexandr Melnikov ([@ALEXGREENCH](https://github.com/ALEXGREENCH))**: revived and updated Jasmine IM,
   [ALEXGREENCH/JasmineIM](https://github.com/ALEXGREENCH/JasmineIM)
 - **Symnok ([@Symnok](https://github.com/Symnok))**: this version,
