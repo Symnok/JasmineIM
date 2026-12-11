@@ -521,8 +521,7 @@ public class ProfilesActivity extends Activity {
                                     pdata.autoconnect = autoconnect1.isChecked();
                                     pdata.enabled = enabled1.isChecked();
                                     pa.add(pdata);
-                                    ICQProfile profile = new ICQProfile(pdata.id, pdata.pass, service, pdata.autoconnect, pdata.enabled);
-                                    profile.network = net.copy();
+                                    ICQProfile profile = new ICQProfile(pdata.id, pdata.pass, service, pdata.autoconnect, pdata.enabled, net.copy());
                                     service.profiles.addProfile(profile);
                                     service.profiles.writeProfilesToFile();
                                     service.handleProfileChanged();

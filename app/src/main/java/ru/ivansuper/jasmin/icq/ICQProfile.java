@@ -150,7 +150,9 @@ public class ICQProfile extends IMProfile {
     private boolean ping_answer_received = true;
     private ByteBuffer BUFFER = new ByteBuffer(0);
 
-    public ICQProfile(String uin, String pass, jasminSvc svcParam, boolean autoconnect, boolean enabled) {
+    /** The network is needed here: with {@code autoconnect} the constructor connects already. */
+    public ICQProfile(String uin, String pass, jasminSvc svcParam, boolean autoconnect, boolean enabled, OscarNetwork network) {
+        this.network = network;
         this.password = "";
         this.xsts = -1;
         this.xtitle = " ";

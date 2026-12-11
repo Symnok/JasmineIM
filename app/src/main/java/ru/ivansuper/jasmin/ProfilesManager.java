@@ -96,10 +96,6 @@ public class ProfilesManager {
                             }
                             boolean autoconnect = dis.readBoolean();
                             boolean enabled = dis.readBoolean();
-                            ICQProfile profile = new ICQProfile(sUIN, sPASS, this.svc, autoconnect, this.EnableFeatureFirstTime || enabled);
-                            if (sNICK != null) {
-                                profile.nickname = sNICK;
-                            }
                             byte[] reservedIn = new byte[OscarNetwork.RESERVED_SIZE];
                             dis.readFully(reservedIn);
                             OscarNetwork net = OscarNetwork.fromReserved(reservedIn);
@@ -107,7 +103,10 @@ public class ProfilesManager {
                                 //noinspection deprecation
                                 net = OscarNetwork.fromLegacyPrefs(PreferenceManager.getDefaultSharedPreferences(this.svc));
                             }
-                            profile.network = net;
+                            ICQProfile profile = new ICQProfile(sUIN, sPASS, this.svc, autoconnect, this.EnableFeatureFirstTime || enabled, net);
+                            if (sNICK != null) {
+                                profile.nickname = sNICK;
+                            }
                             this.profiles.add(profile);
                             continue;
                         case IMProfile.JABBER:
